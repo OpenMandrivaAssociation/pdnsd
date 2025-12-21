@@ -31,6 +31,11 @@ URL: https://www.phys.uu.nl/~rombouts/pdnsd/index.html
 Requires(pre): rpm-helper
 Requires(postun): rpm-helper
 
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 %description
 pdnsd is a proxy DNS daemon with permanent (disk-)cache and the ability
 to serve local records. It is designed to detect network outages or hangups
